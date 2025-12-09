@@ -13,5 +13,3 @@ This project showcases my introduction, skills, projects, and a functional conta
 - `contact.html` – Contact Form  
 ---
 
-## 📂 Folder Structure
-
